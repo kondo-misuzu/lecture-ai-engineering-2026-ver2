@@ -14,7 +14,7 @@
 
 <!-- 基礎・実装・発展のどれか1つに取り組めば完了です。 -->
 
-- 取り組んだレベル：基礎 / 実装 / 発展
-- やったこと：
-- 結果：
-- 気づき・疑問：
+- 取り組んだレベル：基礎に取り組んだ
+- やったこと：app/mcp_server.pyを変更し、glossary_get_lecture_summaryもツールとして使える状態にした。
+- 結果：エージェント側を変えずに、一覧にglossary_get_lecture_summaryが増えたことを確認できた。「第2回では何を学びますか？」と質問したとき、glossary_get_lecture_summaryが呼ばれることが確認できた。テストがすべて通ることを確認できた。
+- 気づき・疑問：なぜ、エージェント側のコードを変えずにmcp_server.pyを変更するだけでツールが使えるのか、どこかでglossary_get_lecture_summaryを定義しているのか疑問に思った。Quriに聞いたところ、app/tools.pyでget_lecture_summaryを定義しており、MCPツール名がglossary_get_lecture_summaryとなっているのは、glossaryというサーバーの名前が関数名の前についているだけであるという説明を読んで納得した。
